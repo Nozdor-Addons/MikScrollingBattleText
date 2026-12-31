@@ -5,6 +5,8 @@
 ## Dependencies: MikScrollingBattleText
 ## LoadOnDemand: 1
 ## X-Child-Of: MikScrollingBattleText
+## X-Nozdor-DemonHunter: 1
+## X-Nozdor-Monk: 1
 Localization\localization.xml
 MSBTOptionsControls.lua
 MSBTOptionsPopups.lua
