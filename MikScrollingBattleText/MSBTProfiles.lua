@@ -1484,6 +1484,8 @@ local masterProfile = {
 
  -- Class color settings.
  DEATHKNIGHT	= CreateClassSettingsTable("DEATHKNIGHT"),
+ DEMONHUNTER	= CreateClassSettingsTable("DEMONHUNTER"),
+ MONK			= CreateClassSettingsTable("MONK"),
  DRUID			= CreateClassSettingsTable("DRUID"),
  HUNTER			= CreateClassSettingsTable("HUNTER"),
  MAGE			= CreateClassSettingsTable("MAGE"),
